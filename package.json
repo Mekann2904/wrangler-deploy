@@ -1,0 +1,19 @@
+{
+  "name": "wrangler-deploy",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "postinstall": "node scripts/postinstall-patch-miniflare.mjs"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^12.6.9",
+    "astro": "^5.13.10"
+  },
+  "devDependencies": {
+    "wrangler": "^4.38.0"
+  }
+}

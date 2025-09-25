@@ -1,0 +1,14 @@
+{
+  "name": "wrangler-deploy",
+  "main": ".cloudflare/worker.mjs",
+  "workers_dev": false,
+  "compatibility_date": "2025-09-22",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist/client",
+    "html_handling": "auto-trailing-slash"
+  },
+  "build": {
+    "command": "pnpm run build"
+  }
+}
